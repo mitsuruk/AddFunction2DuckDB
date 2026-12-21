@@ -11,6 +11,9 @@ and added.
   correction). DuckDB does not have it
 - Verified by extracting duckdb-2.0.1.tar.gz, modifying the source, and running
   these steps exactly as written (results at the end)
+- To make sure nothing is missed (specification, implementation, build, tests),
+  see [checklist.md](checklist.md). It is based only on the official documents
+  and assumes a statistical aggregate function
 
 ## Overview
 
